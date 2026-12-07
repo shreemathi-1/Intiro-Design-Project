@@ -9,11 +9,20 @@ html { scroll-behavior: smooth; }
 .studio-header a { display: inline-flex; min-height: 44px; align-items: center; }
 .studio-header nav { font: 600 clamp(11px, .78125cqw, 18px)/1 "Inter:Semi Bold", sans-serif; text-transform: uppercase; letter-spacing: .11em; }
 .studio-wordmark { position: absolute; left: 50%; top: 3.15cqw; transform: translate(-50%, -50%); font: 400 clamp(22px, 2.08333cqw, 52px)/1 Arial, sans-serif; letter-spacing: -.06em; }
-[class*="font-['Brand']"] { font-family: Arial, sans-serif; letter-spacing: -.045em; transform: translateY(-50%) scaleX(1.05); }
-a:hover { text-decoration: underline; text-underline-offset: .25em; }
-[data-name="div.project__image"] img, [data-name="div.sector-spotlight-item__image"] img { transition: scale .45s ease; }
+[class*="font-['Brand']"] { font-family: Arial, sans-serif; letter-spacing: -.045em; transform: scaleX(1.05); }
+/* No underline on hover, anywhere */
+a, a:hover { text-decoration: none; }
+/* Zoom-in on hover for every photo (SVG icons excluded). The image's wrapper clips the zoom. */
+.studio-site :has(> img:not([src$=".svg"])) { overflow: clip; }
+.studio-site img:not([src$=".svg"]) { transition: scale .45s ease; }
+/* Hover selectors avoid :has(), which some browsers (notably Safari) don't re-check on hover. */
+.studio-site :hover > img:not([src$=".svg"]),
+/* some photos sit in a pointer-events-none wrapper: hovering the wrapper's parent counts */
+.studio-site :hover > .pointer-events-none > img:not([src$=".svg"]),
 [data-name="Component 2"]:hover [data-name="div.project__image"] img,
 [data-name="div.sector-spotlight-item__image"]:hover img { scale: 1.045; }
+/* Dark overlays over photos must not block the hover */
+[data-name="::after"] { pointer-events: none; }
 .page-enter { animation: page-in .35s ease both; }
 @keyframes page-in { from { opacity: .65; } to { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -21,13 +30,11 @@ a:hover { text-decoration: underline; text-underline-offset: .25em; }
 }
 
 .inquiry-form { width: 51.04cqw; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .57cqw 1.04cqw; font: 400 max(12px,.78125cqw)/1.45 "Inter:Regular", sans-serif; }
-.inquiry-form label:not(.file-drop) { display: grid; align-content: start; }
+.inquiry-form label { display: grid; align-content: start; }
 .inquiry-form label > span, .field-heading { font: 500 max(11px,.68cqw)/1.6 "Inter:Medium", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-.inquiry-form :is(input:not([type=file]),select,textarea) { width: 100%; min-height: 44px; border-bottom: 1px solid #d9cab7; padding: .57cqw 0; color: #2d2926; }
+.inquiry-form :is(input,select,textarea) { width: 100%; min-height: 44px; border-bottom: 1px solid #d9cab7; padding: .57cqw 0; color: #2d2926; }
 .inquiry-form :is(input,textarea)::placeholder { color: #2d2926; }
 .inquiry-form textarea { border: 1px solid #d9cab7; min-height: 5cqw; padding: .78cqw; resize: vertical; }
-.file-drop { display: grid; place-items: center; gap: 4px; padding: 1.65cqw 8px; margin-top: 8px; background: #00000005; border: 1px dashed #aaa099; border-radius: 4px; cursor: pointer; }
-.file-drop:focus-within { outline: 2px solid currentColor; outline-offset: 3px; }
 
 /* ================================================================
    Tablet and phone (below 1024px)
@@ -218,10 +225,9 @@ a:hover { text-decoration: underline; text-underline-offset: .25em; }
   [data-node-id="4031:3969"] :is(p, a) { display: inline; position: static; translate: none; }
   .inquiry-form { width: calc(100% - 2 * var(--gutter)); max-width: 720px; gap: 16px 20px; font-size: 15px; }
   .inquiry-form label > span, .field-heading { font-size: 12px; }
-  .inquiry-form :is(input:not([type=file]), select, textarea) { padding: 8px 0; font-size: 16px; }
+  .inquiry-form :is(input, select, textarea) { padding: 8px 0; font-size: 16px; }
   .inquiry-form textarea { min-height: 120px; padding: 10px; }
-  .file-drop { padding: 20px; }
-}
+  }
 
 /* ================================================================
    Phone (below 640px)

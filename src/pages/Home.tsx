@@ -28,7 +28,7 @@ function HomeHero() {
       <div className="content-stretch flex flex-col items-start justify-center overflow-clip relative shrink-0 w-full" data-node-id="4027:1239" data-name="div#splide01-track">
         <div className="h-[58.489583cqw] relative shrink-0 w-full" data-node-id="4027:1240" data-name="div#splide01-list">
           <div inert aria-hidden="true" className="absolute content-stretch flex flex-col inset-0 items-start opacity-0" data-node-id="4027:1241" data-name="2 of 4">
-            <a className="content-stretch cursor-pointer flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" href="https://bamo.com/our-projects/" data-node-id="4027:1242" target="_blank" rel="noreferrer" data-name="a.hero">
+            <div className="content-stretch flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" data-node-id="4027:1242" data-name="a.hero">
               <div className="absolute content-stretch flex flex-col inset-0 items-start justify-center" data-node-id="4027:1243" data-name="div.hero__image">
                 <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="4027:1244" data-name="Custom wave-form slatted ceiling by BAMO that shifts with changing light in a Palm Beach sunroom.">
                   <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -48,10 +48,10 @@ function HomeHero() {
                   </div>
                 </div>
               </div>
-            </a>
+            </div>
           </div>
           <div inert aria-hidden="true" className="absolute content-stretch flex flex-col inset-0 items-start opacity-0" data-node-id="4027:1249" data-name="3 of 4">
-            <a className="content-stretch cursor-pointer flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" href="https://bamo.com/our-process/" data-node-id="4027:1250" target="_blank" rel="noreferrer" data-name="a.hero">
+            <div className="content-stretch flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" data-node-id="4027:1250" data-name="a.hero">
               <div className="absolute content-stretch flex flex-col inset-0 items-start justify-center" data-node-id="4027:1251" data-name="div.hero__image">
                 <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="4027:1252" data-name="BAMO-LUXURY-INTERIOR-DESIGN-KITCHEN-PROVIDENCE-1920x1440.jpeg">
                   <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -73,10 +73,10 @@ function HomeHero() {
                   </div>
                 </div>
               </div>
-            </a>
+            </div>
           </div>
           <div inert aria-hidden="true" className="absolute content-stretch flex flex-col inset-0 items-start opacity-0" data-node-id="4027:1257" data-name="4 of 4">
-            <a className="content-stretch cursor-pointer flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" href="https://bamo.com/connect/" data-node-id="4027:1258" target="_blank" rel="noreferrer" data-name="a.hero">
+            <div className="content-stretch flex h-[62.5cqw] items-end p-[2.604167cqw] relative shrink-0 w-full" data-node-id="4027:1258" data-name="a.hero">
               <div className="absolute content-stretch flex flex-col inset-0 items-start justify-center" data-node-id="4027:1259" data-name="div.hero__image">
                 <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="4027:1260" data-name="BAMO_Home_Hero_004-1920x1080.jpg">
                   <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -98,10 +98,10 @@ function HomeHero() {
                   </div>
                 </div>
               </div>
-            </a>
+            </div>
           </div>
           <div className="absolute content-stretch flex flex-col inset-0 items-start" data-node-id="4027:1265" data-name="1 of 4">
-            <a className="content-stretch cursor-pointer flex h-[58.489583cqw] items-end px-[4.166667cqw] py-[2.604167cqw] relative shrink-0 w-full" href="https://bamo.com/our-studio/" data-node-id="4027:1266" target="_blank" rel="noreferrer" data-name="a.hero">
+            <div className="content-stretch flex h-[58.489583cqw] items-end px-[4.166667cqw] py-[2.604167cqw] relative shrink-0 w-full" data-node-id="4027:1266" data-name="a.hero">
               <div className="absolute content-stretch flex flex-col inset-0 items-start justify-center" data-node-id="4027:1267" data-name="div.hero__image">
                 <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="4027:1268" data-name="BAMO_Home_Hero_00-1920x1080.jpg">
                   <DesignImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBamoHomeHero001920X1080Jpg} />
@@ -119,7 +119,7 @@ function HomeHero() {
                   </div>
                 </div>
               </div>
-            </a>
+            </div>
           </div>
         </div>
       </div>
@@ -194,11 +194,11 @@ function RoomGallery() {
                 </div>
               </div>
               <div className="col-[3/span_5] h-[22.864583cqw] justify-self-stretch overflow-clip relative row-[10/span_6] shrink-0" data-node-id="4027:1321" data-name="div.sector-spotlight-item__image">
-                <a className="absolute content-stretch cursor-pointer flex h-[22.546875cqw] items-start justify-center left-0 pb-[0.155729cqw] top-0" href="https://bamo.com/projects/passalacqua/" data-node-id="4027:1322" target="_blank" rel="noreferrer" data-name="a">
+                <div className="absolute content-stretch flex h-[22.546875cqw] items-start justify-center left-0 pb-[0.155729cqw] top-0" data-node-id="4027:1322" data-name="a">
                   <div className="h-full max-w-[29.600522cqw] relative shrink-0 w-[29.600521cqw]" data-node-id="4027:1323" data-name="BAMO’s restoration and luxury hotel design for the historic Passalacqua villa on Lake Como, Italy.">
                     <DesignImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBamOsRestorationAndLuxuryHotelDesignForTheHistoricPassalacquaVillaOnLakeComoItaly1} />
                   </div>
-                </a>
+                </div>
               </div>
             </div>
           </div>
@@ -266,11 +266,11 @@ function Studio() {
                     <p className="leading-[1.444]">Through thoughtful planning, refined aesthetics and exceptional craftsmanship, we transform interiors into meaningful environments that reflect individuality, inspire everyday living and stand the test of time.</p>
                   </div>
                 </div>
-                <a href="https://bamo.com/our-studio/" className="content-stretch flex items-start pb-[1.5px] relative shrink-0" data-node-id="4027:1348" data-name="Component 5">
+                <div className="content-stretch flex items-start pb-[1.5px] relative shrink-0" data-node-id="4027:1348" data-name="Component 5">
                   <div className="[word-break:break-word] flex flex-col font-['Inter:Medium'] font-medium justify-center leading-[0] not-italic relative shrink-0 text-[#611f08] text-[length:max(var(--fs-label),0.692708cqw)] tracking-[1.68px] uppercase whitespace-nowrap" data-node-id="I4027:1348;4027:400">
                     <p className="leading-[1.955]">Explore Our Studio</p>
                   </div>
-                </a>
+                </div>
               </div>
             </div>
           </div>

@@ -16,6 +16,7 @@ function responsiveSource(src: string | undefined) {
 
 export default function DesignImage(props: ImgHTMLAttributes<HTMLImageElement>) {
   const [failed, setFailed] = useState(false)
-  if (failed) return <span className={`${props.className ?? ''} grid place-items-center bg-[#d9cab7] p-2 text-center text-sm text-[#2d2926]`}>Image unavailable</span>
+  // A missing file renders nothing rather than a placeholder box.
+  if (failed) return null
   return <img {...props} {...responsiveSource(props.src)} decoding="async" onError={() => setFailed(true)} />
 }

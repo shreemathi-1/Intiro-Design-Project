@@ -1,20 +1,7 @@
-import DesignImage from "../components/DesignImage";
-import { Artwork as Component2, Arrow as Component1 } from "../components/Artwork";
-
-const backgrounds = {
-  "/": "/assets/7de17.svg",
-  "/works": "/assets/2-7de17.svg",
-  "/works/building-elevations": "/assets/3-7de17.svg",
-  "/contact": "/assets/4-7de17.svg",
-} as const;
-
+import { Artwork as Component2 } from "../components/Artwork";
 function Footer({ path }: { path: string }) {
-  const background = backgrounds[path as keyof typeof backgrounds] ?? backgrounds["/"];
   return (
     <div className="bg-[#fffaf2] content-stretch flex flex-col items-start max-w-[100cqw] overflow-clip relative shrink-0 w-full z-[1]" data-node-id="4027:1377" data-name="footer#footer">
-      <div className="-translate-x-1/2 absolute bottom-0 h-[58.28125cqw] left-1/2 w-[100cqw]" data-node-id="4027:1378" data-name="Component 2">
-        <DesignImage alt="" className="absolute block inset-0 max-w-none size-full" src={background} />
-      </div>
       <div className="grid grid-cols-[__35.418229cqw_59.373438cqw] grid-rows-[__11.634375cqw_31.060417cqw] h-[45.298438cqw] pt-[6.25cqw] px-[4.166667cqw] relative shrink-0 w-full" data-node-id="4027:1379" data-name="div.footer">
         <div className="col-1 h-[11.634375cqw] justify-self-stretch relative row-1 shrink-0" data-node-id="4027:1380" data-name="div.footer__content">
           <div className="absolute content-stretch flex flex-col items-start left-0 right-0 top-0" data-node-id="4027:1381" data-name="span.js-fade-in">
@@ -98,23 +85,23 @@ function Footer({ path }: { path: string }) {
                 </div>
               </div>
               <div className="absolute content-stretch flex gap-[0.520833cqw] items-start left-0 right-0 top-[3.320312cqw]" data-node-id="4027:1426" data-name="ul#menu-social-menu">
-                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-node-id="4027:1427" data-name="li.menu-item">
-                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-node-id="4027:1428" data-name="a">
+                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="li.menu-item">
+                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-name="a">
                     <Component2 className="relative shrink-0 size-[0.833333cqw]" variant="3" />
                   </div>
                 </div>
-                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-node-id="4027:1430" data-name="li.menu-item">
-                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-node-id="4027:1431" data-name="a">
+                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="li.menu-item">
+                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-name="a">
                     <Component2 className="relative shrink-0 size-[0.833333cqw]" variant="4" />
                   </div>
                 </div>
-                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-node-id="4027:1433" data-name="li.menu-item">
-                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-node-id="4027:1434" data-name="a">
+                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="li.menu-item">
+                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-name="a">
                     <Component2 className="relative shrink-0 size-[0.833333cqw]" variant="5" />
                   </div>
                 </div>
-                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-node-id="4027:1436" data-name="li.menu-item">
-                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-node-id="4027:1437" data-name="a">
+                <div className="content-stretch flex flex-col items-start relative self-stretch shrink-0" data-name="li.menu-item">
+                  <div className="content-stretch flex items-start pb-[0.15625cqw] relative shrink-0" data-name="a">
                     <Component2 className="h-[0.828438cqw] relative shrink-0 w-[0.833333cqw]" variant="6" />
                   </div>
                 </div>
