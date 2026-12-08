@@ -21,6 +21,8 @@ a, a:hover { text-decoration: none; }
 .studio-site :hover > .pointer-events-none > img:not([src$=".svg"]),
 [data-name="Component 2"]:hover [data-name="div.project__image"] img,
 [data-name="div.sector-spotlight-item__image"]:hover img { scale: 1.045; }
+/* Banner images (page heroes, the "start your project" break, contact banner) stay still */
+:is([data-name="div.hero__image"], [data-node-id="4027:1367"], [data-node-id="4031:3965"]) img { scale: none !important; }
 /* Dark overlays over photos must not block the hover */
 [data-name="::after"] { pointer-events: none; }
 .page-enter { animation: page-in .35s ease both; }
